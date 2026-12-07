@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="bg">#F4F5F3</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="raised">#E9ECEA</color>
+    <color name="text">#12171B</color>
+    <color name="muted">#59656F</color>
+    <color name="outline">#DCE1DF</color>
+    <color name="state_off">#496A86</color>
+    <color name="state_near">#9A6408</color>
+    <color name="state_level">#0F7F4E</color>
+    <color name="state_off_soft">#21496A86</color>
+    <color name="state_near_soft">#219A6408</color>
+    <color name="state_level_soft">#210F7F4E</color>
+</resources>

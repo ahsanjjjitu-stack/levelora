@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <path android:pathData="M2,57a48,48 0 1,0 96,0a48,48 0 1,0 -96,0z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="50" android:centerY="57" android:gradientRadius="48">
+                <item android:offset="0" android:color="#401B2A33" />
+                <item android:offset="0.65" android:color="#301B2A33" />
+                <item android:offset="1" android:color="#001B2A33" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M10,50a40,40 0 1,0 80,0a40,40 0 1,0 -80,0z" android:fillColor="#FFFFFF" />
+    <path android:pathData="M10,50a40,40 0 1,0 80,0a40,40 0 1,0 -80,0z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="50" android:centerY="50" android:gradientRadius="40">
+                <item android:offset="0" android:color="#47496A86" />
+                <item android:offset="1" android:color="#C7496A86" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M10,50a40,40 0 1,0 80,0a40,40 0 1,0 -80,0z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="37" android:centerY="32" android:gradientRadius="28">
+                <item android:offset="0" android:color="#E6FFFFFF" />
+                <item android:offset="0.2" android:color="#B3FFFFFF" />
+                <item android:offset="0.45" android:color="#45FFFFFF" />
+                <item android:offset="1" android:color="#00FFFFFF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M10.8,50a39.2,39.2 0 1,0 78.4,0a39.2,39.2 0 1,0 -78.4,0z" android:strokeColor="#496A86" android:strokeWidth="1.6" />
+</vector>
